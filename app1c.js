@@ -14,5 +14,5 @@ SHEETS.detail=d=>{const f=state.finds.find(x=>x.id===d.id);if(!f)return{title:'�
     $('#dShow').onclick=()=>{closeSheets();map.flyTo([f.lat,f.lng],Math.max(map.getZoom(),15))};
     $('#dEdit').onclick=()=>openSheet('form',{id:f.id});
     $('#dDel').onclick=()=>deleteFind(f);
-    $('#dCopy').onclick=async()=>{try{await navigator.clipboard.writeText(f.lat.toFixed(6)+', '+f.lng.toFixed(6));toast('Координаты скопированы','success')}catch(e){toast('Не удалось скопировать','warn')}}}};
+    $('#dCopy').onclick=async()=>{try{await navigator.clipboard.writeText(f.lat.toFixed(6)+', '+f.lng.toFixed(6));toast('Координаты скопированы','success')}catch(e){toast('Не удалось скопировать','warn')}}}}};
 /* RK_APP1C_END */
