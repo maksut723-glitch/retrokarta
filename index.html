@@ -46,8 +46,6 @@ textarea{resize:vertical;min-height:74px}
 label.f{display:block;font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--paper-dim);margin:12px 0 5px}
 .ic{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 :focus-visible{outline:2px solid var(--brass-hi);outline-offset:2px}
-
-/* ---- map ---- */
 #map{position:absolute;inset:0;z-index:0;background:#141008}
 #map::after{content:"";position:absolute;inset:0;z-index:750;pointer-events:none;
   background:radial-gradient(120% 95% at 50% 45%,transparent 60%,rgba(15,10,4,.36));}
@@ -59,8 +57,6 @@ label.f{display:block;font-size:12px;letter-spacing:.6px;text-transform:uppercas
 .leaflet-tooltip{background:var(--surface);color:var(--paper);border:1px solid var(--line-strong);border-radius:8px;font-family:var(--fb);box-shadow:0 4px 14px rgba(0,0,0,.5)}
 .leaflet-tooltip-top:before{border-top-color:var(--line-strong)}
 .rk-quad{position:absolute;left:0;top:0;transform-origin:0 0;pointer-events:none;will-change:transform;image-rendering:auto;filter:sepia(.12) saturate(.94)}
-
-/* ---- pins ---- */
 .pin{width:34px;height:34px;border-radius:50% 50% 50% 4px;transform:rotate(-45deg);display:flex;align-items:center;justify-content:center;border:2px solid rgba(15,10,4,.55);box-shadow:0 4px 10px rgba(0,0,0,.5)}
 .pin .ic{width:17px;height:17px;transform:rotate(45deg);color:#1d1509;stroke-width:2.2}
 .pin-new{animation:drop .5s cubic-bezier(.2,1.4,.4,1)}
@@ -72,8 +68,6 @@ label.f{display:block;font-size:12px;letter-spacing:.6px;text-transform:uppercas
 .gps-head{position:absolute;left:50%;top:50%;width:0;height:0;border:7px solid transparent;border-bottom:16px solid rgba(63,191,143,.65);transform-origin:50% 100%;margin:-23px 0 0 -7px}
 .corner{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--brass-hi),var(--brass) 55%,var(--brass-deep));border:2px solid #1d1509;color:#1d1509;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(0,0,0,.6),0 0 12px rgba(242,193,78,.5);cursor:grab}
 .mvertex{width:12px;height:12px;border-radius:50%;background:var(--patina);border:2px solid #10241c;box-shadow:0 0 8px rgba(63,191,143,.8)}
-
-/* ---- brand / chips ---- */
 #brand{position:fixed;z-index:900;top:calc(8px + env(safe-area-inset-top));left:10px;right:10px;display:flex;align-items:center;gap:8px;pointer-events:none}
 #brand>*{pointer-events:auto}
 .plaque{display:flex;align-items:center;gap:9px;background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line-strong);border-radius:14px;padding:6px 12px 6px 8px;box-shadow:0 6px 20px rgba(0,0,0,.5)}
@@ -89,10 +83,7 @@ label.f{display:block;font-size:12px;letter-spacing:.6px;text-transform:uppercas
 .icon-btn:active{transform:scale(.93)}
 .icon-btn[aria-pressed="true"]{background:linear-gradient(180deg,var(--patina-deep),#14503c);color:#d9ffef;border-color:var(--patina)}
 .icon-btn:disabled{opacity:.4}
-
-/* ---- right rail ---- */
 #rail{position:fixed;z-index:900;right:10px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:8px}
-/* ---- dock ---- */
 #dock{position:fixed;z-index:900;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line-strong);border-radius:18px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.6);display:flex;flex-direction:column;gap:9px}
 #dockRowA{display:flex;align-items:center;gap:10px;min-height:34px}
 #dockRowA .lab{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--paper-dim);white-space:nowrap}
@@ -115,8 +106,6 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;heigh
 input[type=range]:active::-webkit-slider-thumb{box-shadow:0 0 14px rgba(242,193,78,.8)}
 input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--brass-deep),var(--brass))}
 input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--brass);border:2px solid #1d1509}
-
-/* ---- in-map floating ---- */
 .float{position:absolute;z-index:800;left:50%;transform:translateX(-50%)}
 #navPill,#measureChip{top:66px;display:none;align-items:center;gap:9px;background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line-strong);border-radius:999px;padding:7px 9px 7px 12px;box-shadow:0 8px 22px rgba(0,0,0,.6);max-width:92%;white-space:nowrap}
 #navPill.on,#measureChip.on{display:flex}
@@ -139,8 +128,6 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 #addConfirm{position:fixed;z-index:950;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));display:none;gap:8px;background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line-strong);border-radius:18px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.6)}
 #addConfirm.on{display:flex}
 #addConfirm .btn{flex:1}
-
-/* ---- sheets ---- */
 #sheetBackdrop{position:fixed;inset:0;z-index:990;background:var(--scrim);backdrop-filter:blur(2px);opacity:0;pointer-events:none;transition:opacity .25s}
 #sheetBackdrop.on{opacity:1;pointer-events:auto}
 #sheet{position:fixed;z-index:1000;left:0;right:0;bottom:0;max-height:78vh;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--surface2),var(--surface) 90px);border:1px solid var(--line-strong);border-bottom:none;border-radius:20px 20px 0 0;box-shadow:0 -12px 40px rgba(0,0,0,.6);transform:translateY(105%);transition:transform .28s cubic-bezier(.2,.9,.25,1.05)}
@@ -150,8 +137,6 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 #sheetBody{overflow-y:auto;overscroll-behavior:contain;padding:12px 14px calc(16px + env(safe-area-inset-bottom))}
 #sheetBack{display:none}
 #sheetBack.on{display:flex}
-
-/* ---- content pieces ---- */
 .card{background:linear-gradient(180deg,#2e2414,#261d10);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}
 .card h4{font-family:var(--fd);font-size:16px;color:var(--paper);margin-bottom:3px}
 .card p{font-size:13px;color:var(--paper-dim);line-height:1.45}
@@ -200,16 +185,12 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 a{color:var(--lapis)}
 hr.dash{border:none;border-top:1px dashed var(--line);margin:12px 0}
-
-/* ---- toasts ---- */
 #toasts{position:fixed;z-index:1100;left:10px;right:10px;bottom:calc(var(--dock-h) + 22px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px;align-items:center;pointer-events:none}
 .toast{pointer-events:auto;display:flex;align-items:center;gap:10px;max-width:520px;width:100%;background:linear-gradient(180deg,#33291a,#282013);border:1px solid var(--line-strong);border-left:4px solid var(--brass);border-radius:13px;padding:11px 12px;font-size:13.5px;box-shadow:0 10px 26px rgba(0,0,0,.65);animation:tin .3s cubic-bezier(.2,1.2,.4,1)}
 .toast.success{border-left-color:var(--patina)}.toast.warn{border-left-color:var(--warn)}.toast.danger{border-left-color:var(--cinnabar)}.toast.info{border-left-color:var(--lapis)}
 .toast .grow{flex:1}
 .toast button.act{color:var(--brass-hi);font-weight:700;font-size:13px;padding:6px 10px;border:1px solid var(--line-strong);border-radius:9px;white-space:nowrap}
 @keyframes tin{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
-
-/* ---- onboarding ---- */
 #onboard{position:fixed;inset:0;z-index:1200;display:none;align-items:center;justify-content:center;background:var(--scrim);backdrop-filter:blur(3px);padding:16px}
 #onboard.on{display:flex}
 #onboard .box{width:100%;max-width:430px;max-height:88vh;overflow-y:auto;background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line-strong);border-radius:20px;padding:20px 18px;box-shadow:0 20px 60px rgba(0,0,0,.7);animation:tin .35s cubic-bezier(.2,1.2,.4,1)}
@@ -218,7 +199,6 @@ hr.dash{border:none;border-top:1px dashed var(--line);margin:12px 0}
 #onboard .rose{display:block;width:76px;height:76px;margin:0 auto 8px}
 #bootError{position:fixed;inset:0;z-index:1300;display:none;align-items:center;justify-content:center;background:var(--bg);padding:20px;text-align:center}
 #bootError.on{display:flex}
-
 @media (min-width:920px){
   #map{left:396px}
   #brand{right:auto;width:374px}
@@ -368,649 +348,7 @@ hr.dash{border:none;border-top:1px dashed var(--line);margin:12px 0}
 <input type="file" id="fileScan" accept="image/*" hidden>
 <input type="file" id="fileImport" accept=".json,application/json" hidden>
 
-<script>
-'use strict';
-/* ============ РетроКарта 0.1 «Минская область» ============ */
-const $=s=>document.querySelector(s);
-const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
-const uid=()=> (crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random().toString(36).slice(2));
-const RK_TILES='rk-tiles-v1', LS_SET='rk-settings', LS_SEEN='rk-seen', LS_SEED='rk-seeded';
-const MINSK=[53.90,27.56], OBLAST=[[52.65,25.4],[54.75,29.6]];
-const CATS={
-  coins:{n:'Монеты',hex:'#d9a13c',i:'i-coin'},
-  item:{n:'Предметы',hex:'#3fbf8f',i:'i-item'},
-  place:{n:'Урочища',hex:'#5b8fe8',i:'i-mound'},
-  heritage:{n:'Наследие',hex:'#e8503a',i:'i-heritage'},
-  note:{n:'Заметки',hex:'#c9b78d',i:'i-note'}};
-const ERAS={'XVII':'#e8503a','XVIII':'#5b8fe8','XIX':'#d9a13c','XX':'#3fbf8f'};
-const STATUS={new:{n:'Новая',hex:'#d9a13c'},ok:{n:'Проверено',hex:'#3fbf8f'},museum:{n:'Сообщить в музей',hex:'#e8503a'}};
-const state={finds:[],layers:[],set:{opacity:.75,base:'osm',swipe:false,swipeX:.5,acc:true,wake:false},
-  gps:{watch:null,pos:null,follow:false,heading:null},nav:null,measure:{on:false,pts:[],group:null},
-  fit:null,addMode:false,filter:{q:'',cat:'all',sort:'new'},stack:[],installEvt:null,layerErr:{},lastAdded:null,pendingFormGps:false,wakeSentinel:null};
-
-/* ---------- storage ---------- */
-let db=null,memOnly=false;const mem={finds:new Map(),layers:new Map()};
-function openDB(){return new Promise(res=>{try{const r=indexedDB.open('retrokarta',1);
-  r.onupgradeneeded=e=>{const d=e.target.result;d.createObjectStore('finds',{keyPath:'id'});d.createObjectStore('layers',{keyPath:'id'});};
-  r.onsuccess=e=>{db=e.target.result;res()};r.onerror=()=>{memOnly=true;res()};}catch(e){memOnly=true;res()}})}
-const st=n=>memOnly?null:db.transaction(n,'readwrite').objectStore(n);
-function dbAll(n){return new Promise(res=>{if(memOnly)return res([...mem[n].values()]);const r=st(n).getAll();r.onsuccess=()=>res(r.result||[]);r.onerror=()=>res([])})}
-function dbPut(n,v){return new Promise(res=>{if(memOnly){mem[n].set(v.id,v);return res()}const r=st(n).put(v);r.onsuccess=r.onerror=()=>res()})}
-function dbDel(n,id){return new Promise(res=>{if(memOnly){mem[n].delete(id);return res()}const r=st(n).delete(id);r.onsuccess=r.onerror=()=>res()})}
-function dbClear(n){return new Promise(res=>{if(memOnly){mem[n].clear();return res()}const r=st(n).clear();r.onsuccess=r.onerror=()=>res()})}
-function saveSet(){try{localStorage.setItem(LS_SET,JSON.stringify(state.set))}catch(e){}}
-function loadSet(){try{Object.assign(state.set,JSON.parse(localStorage.getItem(LS_SET)||'{}'))}catch(e){}}
-
-/* ---------- helpers ---------- */
-const hav=(a,b)=>{const R=6371000,r=x=>x*Math.PI/180,dLa=r(b.lat-a.lat),dLo=r(b.lng-a.lng),
-  h=Math.sin(dLa/2)**2+Math.cos(r(a.lat))*Math.cos(r(b.lat))*Math.sin(dLo/2)**2;return 2*R*Math.asin(Math.sqrt(h))};
-const bear=(a,b)=>{const r=x=>x*Math.PI/180,y=Math.sin(r(b.lng-a.lng))*Math.cos(r(b.lat)),
-  x=Math.cos(r(a.lat))*Math.sin(r(b.lat))-Math.sin(r(a.lat))*Math.cos(r(b.lat))*Math.cos(r(b.lng-a.lng));
-  return (Math.atan2(y,x)*180/Math.PI+360)%360};
-const fmtD=m=>m<1000?Math.round(m)+' м':(m/1000).toFixed(m<10000?2:1)+' км';
-const wind=d=>['С','СВ','В','ЮВ','Ю','ЮЗ','З','СЗ'][Math.round(d/45)%8];
-const fmtDate=t=>new Date(t).toLocaleDateString('ru-RU',{day:'numeric',month:'short',year:'2-digit'});
-function toast(msg,type='info',act){const box=$('#toasts');while(box.children.length>2)box.firstChild.remove();
-  const t=document.createElement('div');t.className='toast '+type;
-  t.innerHTML='<span class="grow">'+msg+'</span>'+(act?'<button class="act">'+esc(act.label)+'</button>':'')+'<button class="mini-x" aria-label="Закрыть"><svg class="ic" style="width:15px;height:15px"><use href="#i-x"/></svg></button>';
-  const kill=()=>{t.remove()};const tm=setTimeout(kill,act?6500:3400);
-  t.querySelector('.mini-x').onclick=()=>{clearTimeout(tm);kill()};
-  if(act)t.querySelector('.act').onclick=()=>{clearTimeout(tm);kill();act.fn()};
-  box.appendChild(t)}
-function downscale(file,max){return new Promise((res,rej)=>{const img=new Image();const u=URL.createObjectURL(file);
-  img.onload=()=>{const k=Math.min(1,max/Math.max(img.width,img.height));const c=document.createElement('canvas');
-    c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);
-    c.getContext('2d').drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(u);res(c.toDataURL('image/jpeg',.85))};
-  img.onerror=()=>{URL.revokeObjectURL(u);rej(new Error('img'))};img.src=u})}
-function download(name,text,mime){const b=new Blob([text],{type:mime});const u=URL.createObjectURL(b);
-  const a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),4000)}
-const isDesk=()=>matchMedia('(min-width:920px)').matches;
-const eraSeal=e=>e?'<span class="seal" style="border-color:'+(ERAS[e]||'#d9a13c')+';color:'+(ERAS[e]||'#d9a13c')+'">'+e+'</span>':'<span class="seal" style="border-color:var(--line-strong);color:var(--paper-dim)">—</span>';
-
-/* ---------- map ---------- */
-let map,histPane,baseLayers,activeBase,markers,gpsMarker,gpsAcc,navLine,swipeEl;
-const quads=new Map(),xyzs=new Map();
-function initMap(){
-  map=L.map('map',{zoomControl:false,doubleClickZoom:true}).setView(MINSK,8);
-  map.createPane('hist');histPane=map.getPane('hist');histPane.style.zIndex=350;
-  histPane.style.opacity=state.set.opacity;
-  const hp=map.createPane('handles');hp.style.zIndex=650;
-  baseLayers={
-    osm:L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:20,maxNativeZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}),
-    sat:L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:20,maxNativeZoom:19,attribution:'© Esri World Imagery'})};
-  activeBase=baseLayers[state.set.base]||baseLayers.osm;activeBase.addTo(map);
-  L.control.scale({metric:true,imperial:false,position:'topleft'}).addTo(map);
-  markers=L.layerGroup().addTo(map);
-  navLine=L.polyline([],{color:'#e8503a',weight:3,dashArray:'6 8',opacity:.9}).addTo(map);
-  state.measure.group=L.layerGroup().addTo(map);
-  map.on('move',onMapMove);map.on('moveend zoomend viewreset resize',onMapSettle);
-  map.on('zoomstart',()=>{histPane.style.clipPath='none';if(swipeEl)swipeEl.style.display='none'});
-  map.on('zoomend',()=>{$('#zoomIn').disabled=map.getZoom()>=map.getMaxZoom();$('#zoomOut').disabled=map.getZoom()<=map.getMinZoom()});
-  map.on('dragstart',()=>{if(state.gps.follow){state.gps.follow=false;syncGpsBtn()}});
-  map.on('click',e=>{if(state.fit)return;if(state.measure.on)addMeasure(e.latlng)});
-  map.on('contextmenu',e=>{if(state.fit||state.addMode)return;openFindForm({lat:e.latlng.lat,lng:e.latlng.lng})});
-  new ResizeObserver(()=>map.invalidateSize({pan:false})).observe($('#map'));
-  buildInMapWidgets();
-}
-function onMapMove(){updatePaneBox();resetQuads()}
-function onMapSettle(){updatePaneBox();resetQuads()}
-function updatePaneBox(){const s=map.getSize(),tl=map.containerPointToLayerPoint([0,0]);
-  L.DomUtil.setPosition(histPane,tl);histPane.style.width=s.x+'px';histPane.style.height=s.y+'px';applySwipe()}
-function anyHistVisible(){return state.layers.some(l=>l.visible)}
-function applySwipe(){const s=map.getSize();
-  if(state.set.swipe&&anyHistVisible()){const x=Math.round(state.set.swipeX*s.x);
-    histPane.style.clipPath='inset(0 '+(s.x-x)+'px 0 0)';swipeEl.style.display='block';swipeEl.style.left=x+'px';}
-  else{histPane.style.clipPath='none';swipeEl.style.display='none'}}
-function resetQuads(){quads.forEach(q=>q._reset())}
-
-/* ---------- warped image layer (projective, 4 corners) ---------- */
-const Quad=L.Layer.extend({
-  initialize(url,corners,o){this._url=url;this._c=corners.map(c=>L.latLng(c.lat??c[0],c.lng??c[1]));this._w=0;this._h=0;this._o=o||{}},
-  onAdd(m){this._map=m;const img=this._img=L.DomUtil.create('img','rk-quad');img.draggable=false;
-    img.onload=()=>{this._w=img.naturalWidth;this._h=img.naturalHeight;this._reset()};
-    img.onerror=()=>{if(this._o.onErr)this._o.onErr()};
-    img.src=this._url;m.getPane('hist').appendChild(img);
-    m.on('move moveend zoomend viewreset resize',this._reset,this);this._reset()},
-  onRemove(m){m.off('move moveend zoomend viewreset resize',this._reset,this);this._img.remove()},
-  setCorners(c){this._c=c.map(x=>L.latLng(x.lat??x[0],x.lng??x[1]));this._reset()},
-  getCorners(){return this._c},
-  _reset(){const m=this._map;if(!m||!this._w)return;
-    const org=m.containerPointToLayerPoint([0,0]);
-    const p=this._c.map(ll=>m.latLngToLayerPoint(ll).subtract(org));
-    const M=quadMatrix(this._w,this._h,p);
-    this._img.style.width=this._w+'px';this._img.style.height=this._h+'px';
-    this._img.style.transform=M}
-});
-function quadMatrix(w,h,p){
-  const x0=p[0].x,y0=p[0].y,x1=p[1].x,y1=p[1].y,x2=p[2].x,y2=p[2].y,x3=p[3].x,y3=p[3].y;
-  const dx1=x1-x2,dx2=x3-x2,dx3=x0-x1+x2-x3,dy1=y1-y2,dy2=y3-y2,dy3=y0-y1+y2-y3;
-  let g=0,hh=0;const den=dx1*dy2-dx2*dy1;
-  if(Math.abs(den)>1e-9){g=(dx3*dy2-dx2*dy3)/den;hh=(dx1*dy3-dx3*dy1)/den}
-  const a=x1-x0+g*x1,b=x3-x0+hh*x3,d=y1-y0+g*y1,e=y3-y0+hh*y3;
-  return 'matrix3d('+[a/w,d/w,0,g/w,b/h,e/h,0,hh/h,0,0,1,0,x0,y0,0,1].map(v=>+v.toFixed(6)).join(',')+')'}
-
-/* ---------- layers ---------- */
-function showLayer(l){hideLayerVisual(l);
-  if(l.kind==='image'){const q=new Quad(l.data,l.corners,{onErr:()=>toast('Скан слоя «'+esc(l.name)+'» не загрузился','danger')});
-    quads.set(l.id,q);if(l.visible)q.addTo(map)}
-  else{const t=L.tileLayer(l.url,{tms:!!l.tms,maxZoom:20,pane:'hist',attribution:l.attr?esc(l.attr):''});
-    t.on('tileerror',()=>{state.layerErr[l.id]=(state.layerErr[l.id]||0)+1;
-      if(state.layerErr[l.id]===4){toast('Слой «'+esc(l.name)+'»: тайлы не грузятся — проверь ссылку','warn');refreshTopIf('layers')}});
-    xyzs.set(l.id,t);if(l.visible)t.addTo(map)}
-  updatePaneBox()}
-function hideLayerVisual(l){const q=quads.get(l.id);if(q){map.removeLayer(q);quads.delete(l.id)}
-  const t=xyzs.get(l.id);if(t){map.removeLayer(t);xyzs.delete(l.id)}}
-async function toggleLayer(l){l.visible=!l.visible;await dbPut('layers',l);
-  if(l.visible)showLayer(l);else hideLayerVisual(l);
-  syncChrome();refreshTopIf('layers')}
-async function deleteLayer(l){const i=state.layers.indexOf(l);state.layers.splice(i,1);hideLayerVisual(l);await dbDel('layers',l.id);
-  syncChrome();refreshTopIf('layers');
-  toast('Слой «'+esc(l.name)+'» удалён','warn',{label:'Вернуть',fn:async()=>{state.layers.splice(i,0,l);await dbPut('layers',l);showLayer(l);syncChrome();refreshTopIf('layers')}})}
-function restoreLayers(){state.layers.forEach(showLayer)}
-
-/* ---------- fit (georeference) ---------- */
-function defaultCorners(){const b=map.getBounds().pad(-0.18);
-  return [b.getNorthWest(),b.getNorthEast(),b.getSouthEast(),b.getSouthWest()]}
-function startFit(dataUrl,opts={}){cancelFit(true);
-  const corners=opts.corners?opts.corners.map(c=>L.latLng(c[0],c[1])):defaultCorners();
-  const q=new Quad(dataUrl,corners).addTo(map);
-  const handles=corners.map((c,i)=>L.marker(c,{draggable:true,pane:'handles',zIndexOffset:1000,
-    icon:L.divIcon({className:'',html:'<div class="corner">'+(i+1)+'</div>',iconSize:[30,30],iconAnchor:[15,15]})}).addTo(map));
-  state.fit={q,handles,dataUrl,name:opts.name||'Старинная карта',era:opts.era||'XIX',layerId:opts.layerId||null};
-  handles.forEach((h,i)=>{let raf=null;h.on('drag',()=>{state.fit.q.getCorners()[i]=h.getLatLng();
-    if(!raf)raf=requestAnimationFrame(()=>{raf=null;state.fit&&state.fit.q._reset()})})});
-  $('#fitBar').classList.add('on');$('#fitHint').classList.add('on');
-  closeSheets();toast('Тяни углы ①②③④ к тем же местам на современной карте','info')}
-function cancelFit(silent){if(!state.fit)return;map.removeLayer(state.fit.q);
-  state.fit.handles.forEach(h=>map.removeLayer(h));state.fit=null;
-  $('#fitBar').classList.remove('on');$('#fitHint').classList.remove('on');
-  if(!silent)toast('Привязка отменена','info')}
-function fitRotate(dir){if(!state.fit)return;let c=state.fit.q.getCorners().slice();
-  c=dir>0?[c[3],c[0],c[1],c[2]]:[c[1],c[2],c[3],c[0]];
-  state.fit.q.setCorners(c);state.fit.handles.forEach((h,i)=>h.setLatLng(c[i]))}
-function fitToScreen(){if(!state.fit)return;const c=defaultCorners();
-  state.fit.q.setCorners(c);state.fit.handles.forEach((h,i)=>h.setLatLng(c[i]))}
-function fitSave(){if(!state.fit)return;openSheet('layerSave')}
-async function commitLayerSave(name,era){const f=state.fit;if(!f)return;
-  const corners=f.q.getCorners().map(c=>[c.lat,c.lng]);
-  let l=f.layerId?state.layers.find(x=>x.id===f.layerId):null;
-  if(l){Object.assign(l,{name,era,corners,data:f.dataUrl})}
-  else{l={id:uid(),kind:'image',name,era,data:f.dataUrl,corners,visible:true,added:Date.now()};state.layers.push(l)}
-  await dbPut('layers',l);cancelFit(true);showLayer(l);syncChrome();
-  toast('Слой «'+esc(name)+'» сохранён','success');openSheet('layers')}
-
-/* ---------- finds ---------- */
-function findIcon(f,isNew){const c=CATS[f.cat]||CATS.note;
-  return L.divIcon({className:'',iconSize:[34,42],iconAnchor:[17,40],
-    html:'<div class="pin'+(isNew?' pin-new':'')+'" style="background:radial-gradient(circle at 35% 30%,'+c.hex+','+c.hex+' 55%,rgba(0,0,0,.45))"><svg class="ic"><use href="#'+c.i+'"/></svg></div>'})}
-function rebuildMarkers(){markers.clearLayers();
-  state.finds.forEach(f=>{const m=L.marker([f.lat,f.lng],{icon:findIcon(f,f.id===state.lastAdded)});
-    m.bindTooltip(esc(f.name),{direction:'top',offset:[0,-36]});
-    m.on('click',()=>openSheet('detail',{id:f.id}));markers.addLayer(m)});
-  state.lastAdded=null;$('#findsCount').textContent=state.finds.length}
-function filteredFinds(){let a=state.finds.slice();const q=state.filter.q.trim().toLowerCase();
-  if(q)a=a.filter(f=>(f.name+' '+(f.note||'')).toLowerCase().includes(q));
-  if(state.filter.cat!=='all')a=a.filter(f=>f.cat===state.filter.cat);
-  const s=state.filter.sort;
-  if(s==='new')a.sort((x,y)=>y.created-x.created);
-  else if(s==='old')a.sort((x,y)=>x.created-y.created);
-  else if(s==='name')a.sort((x,y)=>x.name.localeCompare(y.name,'ru'));
-  else if(s==='dist'){if(state.gps.pos)a.sort((x,y)=>hav(state.gps.pos,x)-hav(state.gps.pos,y));else a.sort((x,y)=>y.created-x.created)}
-  return a}
-async function saveFind(f){const i=state.finds.findIndex(x=>x.id===f.id);
-  if(i>=0)state.finds[i]=f;else state.finds.push(f);
-  await dbPut('finds',f);state.lastAdded=f.id;rebuildMarkers();refreshTopIf('finds');
-  if(!map.getBounds().contains([f.lat,f.lng]))map.panTo([f.lat,f.lng]);
-  toast('Точка «'+esc(f.name)+'» сохранена','success')}
-async function deleteFind(f){const i=state.finds.findIndex(x=>x.id===f.id);if(i<0)return;
-  state.finds.splice(i,1);await dbDel('finds',f.id);rebuildMarkers();
-  if(state.nav&&state.nav.id===f.id)stopNav();
-  popSheet();refreshTopIf('finds');
-  toast('Точка удалена','warn',{label:'Вернуть',fn:async()=>{state.finds.splice(i,0,f);await dbPut('finds',f);rebuildMarkers();refreshTopIf('finds')}})}
-async function clearDemo(){const demo=state.finds.filter(f=>f.demo);if(!demo.length)return;
-  state.finds=state.finds.filter(f=>!f.demo);for(const f of demo)await dbDel('finds',f.id);
-  rebuildMarkers();refreshTopIf('finds');refreshTopIf('settings');
-  toast('Примеры убраны','info',{label:'Вернуть',fn:async()=>{for(const f of demo){state.finds.push(f);await dbPut('finds',f)}rebuildMarkers();refreshTopIf('finds')}})}
-function seedFinds(){const d=Date.now(),D=864e5;return [
-  {id:uid(),name:'Монеты у костёла, россыпь',cat:'coins',era:'XIX',status:'ok',depth:12,lat:53.9667,lng:27.0500,note:'Пример записи: три полушки у старой дороги на трёхвёрстке Шуберта. Поле за костёлом, сигнал уверенный.',photo:null,created:d-2*D,demo:true},
-  {id:uid(),name:'Урочище «Старый город»',cat:'place',era:'XVIII',status:'new',depth:null,lat:54.0000,lng:27.2833,note:'Пример: на карте Шуберта здесь мельница и переправа. Проверить брод по старому руслу Свислочи.',photo:null,created:d-5*D,demo:true},
-  {id:uid(),name:'Фундамент корчмы у тракта',cat:'place',era:'XVIII',status:'new',depth:null,lat:54.2000,lng:27.8500,note:'Пример: на 10-вёрстке Стрельбицкого корчма на почтовом тракте. На местности — бугор и камень.',photo:null,created:d-9*D,demo:true},
-  {id:uid(),name:'Межевой камень с гербом',cat:'heritage',era:'XIX',status:'museum',depth:null,lat:53.2222,lng:26.6772,note:'Пример предупреждения: предмет наследия. Не перемещать и не копать — сфотографировать и сообщить в музей.',photo:null,created:d-12*D,demo:true},
-  {id:uid(),name:'Переправа через Березину, 1812',cat:'heritage',era:'XIX',status:'museum',depth:null,lat:54.3300,lng:28.6500,note:'Пример: район Студянки — охраняемая историческая зона. Только наблюдение и фото.',photo:null,created:d-15*D,demo:true},
-  {id:uid(),name:'Копейки СССР, россыпь у платформы',cat:'coins',era:'XX',status:'ok',depth:8,lat:54.0250,lng:28.2100,note:'Пример: 1924–1930 гг., поле у старой платформы. Потерянное при базарной торговле.',photo:null,created:d-20*D,demo:true}]}
-
-/* ---------- GPS / nav ---------- */
-function syncGpsBtn(){$('#gpsBtn').setAttribute('aria-pressed',state.gps.follow?'true':'false')}
-function gpsChip(){$('#gpsChip').innerHTML=state.gps.pos
-  ?'<span class="dot" style="background:var(--patina);box-shadow:0 0 7px var(--patina)"></span>±'+Math.round(state.gps.pos.acc)+' м'
-  :'<span class="dot" style="background:var(--paper-dim)"></span>GPS '+(state.gps.watch?'ждёт…':'выкл')}
-function startWatch(){if(state.gps.watch!==null)return;
-  if(!('geolocation'in navigator)){toast('Геолокация не поддерживается','danger');return}
-  if(!isSecureContext){toast('GPS работает только по https — открой приложение через GitHub Pages','warn');return}
-  state.gps.watch=navigator.geolocation.watchPosition(onPos,e=>{toast('GPS: '+esc(e.message),'warn')},{enableHighAccuracy:true,timeout:20000,maximumAge:2000});
-  gpsChip();toast('Ищем спутники… выйди на открытое место','info')}
-function stopWatch(){if(state.gps.watch!==null)navigator.geolocation.clearWatch(state.gps.watch);
-  state.gps.watch=null;state.gps.pos=null;state.gps.follow=false;
-  if(gpsMarker){map.removeLayer(gpsMarker);gpsMarker=null}if(gpsAcc){map.removeLayer(gpsAcc);gpsAcc=null}
-  stopNav();syncGpsBtn();gpsChip()}
-function onPos(p){const ll={lat:p.coords.latitude,lng:p.coords.longitude,acc:p.coords.accuracy||30};
-  state.gps.pos=ll;
-  if(!gpsMarker){gpsMarker=L.marker(ll,{interactive:false,icon:L.divIcon({className:'',iconSize:[22,22],iconAnchor:[11,11],
-      html:'<div class="gps-wrap"><div class="gps-head" id="gpsHead"></div><div class="gps-dot"></div></div>'})}).addTo(map)}
-  else gpsMarker.setLatLng(ll);
-  if(state.set.acc){if(!gpsAcc)gpsAcc=L.circle(ll,{radius:ll.acc,color:'#3fbf8f',weight:1,fillOpacity:.08,interactive:false}).addTo(map);
-    else{gpsAcc.setLatLng(ll);gpsAcc.setRadius(ll.acc)}}
-  else if(gpsAcc){map.removeLayer(gpsAcc);gpsAcc=null}
-  if(state.gps.follow)map.panTo(ll,{animate:true,duration:.5});
-  if(state.nav)updateNav();
-  if(state.pendingFormGps){const la=$('#fLat'),lo=$('#fLng');if(la&&lo){la.value=ll.lat.toFixed(6);lo.value=ll.lng.toFixed(6);state.pendingFormGps=false;toast('Координаты по GPS подставлены','success')}}
-  gpsChip();
-  if(state.filter.sort==='dist'&&topId()==='finds'){const el=$('#findList');if(el)el.innerHTML=findListHtml()}}
-function headingHandler(e){let h=null;
-  if(typeof e.webkitCompassHeading==='number')h=e.webkitCompassHeading;
-  else if(e.absolute&&typeof e.alpha==='number')h=360-e.alpha;
-  if(h!==null){state.gps.heading=h;const el=$('#gpsHead');if(el)el.style.transform='rotate('+h+'deg)';
-    if(state.nav)updateNav()}}
-function startNav(f){state.nav=f;startWatch();closeSheets();updateNav();$('#navPill').classList.add('on');
-  toast('Ведём к «'+esc(f.name)+'». Стрелка показывает направление.','info')}
-function stopNav(){state.nav=null;navLine.setLatLngs([]);$('#navPill').classList.remove('on')}
-function updateNav(){if(!state.nav)return;$('#navName').textContent=state.nav.name;
-  if(!state.gps.pos){$('#navDist').textContent='ждём GPS…';return}
-  const d=hav(state.gps.pos,state.nav),b=bear(state.gps.pos,state.nav);
-  $('#navDist').textContent=fmtD(d)+' · '+wind(b);
-  const rot=state.gps.heading!==null?b-state.gps.heading:b;
-  $('#navNeedle').style.transform='rotate('+rot+'deg)';
-  navLine.setLatLngs([state.gps.pos,state.nav]);
-  if(d<15){toast('Ты на месте — осмотрись вокруг','success');stopNav()}}
-
-/* ---------- measure ---------- */
-function setMeasure(on){state.measure.on=on;$('#measureBtn').setAttribute('aria-pressed',on?'true':'false');
-  $('#measureChip').classList.toggle('on',on);
-  if(!on){state.measure.pts=[];state.measure.group.clearLayers()}else renderMeasure();
-  if(on)toast('Тапай по карте — измеряю расстояние по точкам','info')}
-function addMeasure(ll){state.measure.pts.push(ll);renderMeasure()}
-function renderMeasure(){const g=state.measure.group;g.clearLayers();const pts=state.measure.pts;
-  pts.forEach(p=>g.addLayer(L.marker(p,{interactive:false,icon:L.divIcon({className:'',html:'<div class="mvertex"></div>',iconSize:[12,12],iconAnchor:[6,6]})})));
-  if(pts.length>1)g.addLayer(L.polyline(pts,{color:'#3fbf8f',weight:3,dashArray:'2 7'}));
-  let t=0;for(let i=1;i<pts.length;i++)t+=hav(pts[i-1],pts[i]);
-  $('#measureTotal').textContent=pts.length<2?'тапни ещё точку':fmtD(t)}
-
-/* ---------- add-point mode ---------- */
-function setAddMode(on){state.addMode=on;$('#crosshair').classList.toggle('on',on);
-  $('#addConfirm').classList.toggle('on',on);$('#dock').style.display=on?'none':''}
-function openFindForm(opts){setAddMode(false);openSheet('form',opts)}
-
-/* ---------- in-map widgets ---------- */
-function buildInMapWidgets(){const m=$('#map');
-  m.insertAdjacentHTML('beforeend',
-   '<div id="navPill" class="float"><svg id="navNeedle" class="ic"><use href="#i-needle"/></svg><span id="navDist"></span><span id="navName"></span><button class="mini-x" id="navClose" aria-label="Стоп"><svg class="ic" style="width:15px;height:15px"><use href="#i-x"/></svg></button></div>'+
-   '<div id="measureChip" class="float"><svg class="ic" style="width:18px;height:18px"><use href="#i-ruler"/></svg><span id="measureTotal"></span><button class="mini-x" id="measureReset" aria-label="Сброс"><svg class="ic" style="width:15px;height:15px"><use href="#i-rotl"/></svg></button><button class="mini-x" id="measureClose" aria-label="Выйти"><svg class="ic" style="width:15px;height:15px"><use href="#i-x"/></svg></button></div>'+
-   '<div id="fitBar" class="float"><button class="icon-btn" id="fitRotL" style="width:40px;height:40px" aria-label="Повернуть влево"><svg class="ic"><use href="#i-rotl"/></svg></button><button class="icon-btn" id="fitRotR" style="width:40px;height:40px" aria-label="Повернуть вправо"><svg class="ic"><use href="#i-rotr"/></svg></button><button class="btn btn-sm" id="fitScreen">По экрану</button><button class="btn btn-sm btn-primary" id="fitSave"><svg class="ic" style="width:17px;height:17px"><use href="#i-check"/></svg>Сохранить</button><button class="icon-btn" id="fitCancel" style="width:40px;height:40px" aria-label="Отмена"><svg class="ic"><use href="#i-x"/></svg></button></div>'+
-   '<div id="fitHint">Тяни углы ①②③④ к тем же местам на современной карте</div>'+
-   '<div id="crosshair"><svg class="ic"><use href="#i-target"/></svg></div>'+
-   '<div id="swipeHandle"><div class="grip"><svg class="ic" style="width:18px;height:18px"><use href="#i-swipe"/></svg></div></div>');
-  swipeEl=$('#swipeHandle');
-  ['navPill','measureChip','fitBar','swipeHandle'].forEach(id=>L.DomEvent.disableClickPropagation($('#'+id)));
-  $('#navClose').onclick=stopNav;
-  $('#measureClose').onclick=()=>setMeasure(false);
-  $('#measureReset').onclick=()=>{state.measure.pts=[];renderMeasure()};
-  $('#fitRotL').onclick=()=>fitRotate(-1);$('#fitRotR').onclick=()=>fitRotate(1);
-  $('#fitScreen').onclick=fitToScreen;$('#fitSave').onclick=fitSave;$('#fitCancel').onclick=()=>cancelFit();
-  swipeEl.addEventListener('pointerdown',e=>{e.preventDefault();swipeEl.setPointerCapture(e.pointerId);
-    const move=ev=>{const r=map.getSize().x,x=Math.min(r-8,Math.max(8,ev.clientX-$('#map').getBoundingClientRect().left));
-      state.set.swipeX=x/r;applySwipe()};
-    const up=()=>{swipeEl.removeEventListener('pointermove',move);swipeEl.removeEventListener('pointerup',up);saveSet()};
-    swipeEl.addEventListener('pointermove',move);swipeEl.addEventListener('pointerup',up)});
-  applySwipe()}
-
-/* ---------- sheets ---------- */
-const SHEETS={};
-function topId(){return state.stack.length?state.stack[state.stack.length-1].id:null}
-function openSheet(id,data){state.stack.push({id,data:data||{}});renderSheet()}
-function popSheet(){state.stack.pop();if(state.stack.length)renderSheet();else closeSheets()}
-function closeSheets(keep){state.stack=[];$('#sheet').classList.remove('on');$('#sheetBackdrop').classList.remove('on');
-  if(isDesk()&&!keep)openSheet('layers')}
-function refreshTopIf(id){if(topId()===id)renderSheet()}
-function renderSheet(){const t=state.stack[state.stack.length-1];if(!t)return;
-  const r=SHEETS[t.id](t.data);$('#sheetTitle').textContent=r.title;
-  $('#sheetBack').classList.toggle('on',state.stack.length>1);
-  $('#sheetBody').innerHTML=r.html;$('#sheet').classList.add('on');
-  $('#sheetBackdrop').classList.toggle('on',!isDesk());
-  if(r.mount)r.mount($('#sheetBody'));$('#sheetBody').scrollTop=0}
-function findListHtml(){const a=filteredFinds();
-  if(!a.length)return '<div class="empty"><svg class="rose"><use href="#i-rose"/></svg><p>Ничего не найдено.<br>Добавь точку кнопкой «＋ Точка» или долгим нажатием на карту.</p></div>';
-  return a.map(f=>{const c=CATS[f.cat]||CATS.note,st=STATUS[f.status]||STATUS.new;
-    const dist=state.gps.pos?' · '+fmtD(hav(state.gps.pos,f)):'';
-    return '<div class="fitem" data-id="'+f.id+'"><span class="fic" style="background:radial-gradient(circle at 35% 30%,'+c.hex+','+c.hex+' 60%,rgba(0,0,0,.4))"><svg class="ic"><use href="#'+c.i+'"/></svg></span><span class="grow"><b>'+esc(f.name)+'</b><small>'+c.n+(f.era?' · '+f.era:'')+' · '+fmtDate(f.created)+dist+'</small></span>'+(f.demo?'<span class="badge demo">пример</span>':'')+'<span class="dot" style="background:'+st.hex+'" title="'+st.n+'"></span><button class="mini-x nav-go" data-id="'+f.id+'" aria-label="Вести"><svg class="ic" style="width:16px;height:16px;color:var(--cinnabar)"><use href="#i-needle"/></svg></button></div>'}).join('')}
-
-SHEETS.menu=()=>({title:'Меню',html:
-  '<button class="menu-item" data-nav="catalog"><svg class="ic"><use href="#i-book"/></svg>Каталог старинных карт<small>Шуберт · Стрельбицкий · 1613</small></button>'+
-  '<button class="menu-item" data-nav="layers"><svg class="ic"><use href="#i-layers"/></svg>Слои и привязка</button>'+
-  '<button class="menu-item" data-nav="finds"><svg class="ic"><use href="#i-target"/></svg>Мои точки<small>'+state.finds.length+'</small></button>'+
-  '<button class="menu-item" data-nav="offline"><svg class="ic"><use href="#i-cloud"/></svg>Офлайн-карты<small>скачать район</small></button>'+
-  '<button class="menu-item" data-nav="data"><svg class="ic"><use href="#i-download"/></svg>Экспорт и импорт</button>'+
-  '<button class="menu-item" data-nav="settings"><svg class="ic"><use href="#i-gear"/></svg>Настройки</button>'+
-  '<button class="menu-item" data-nav="help"><svg class="ic"><use href="#i-info"/></svg>Справка и закон</button>'+
-  '<button class="menu-item" id="miInstall"><svg class="ic"><use href="#i-plus"/></svg>Установить на телефон<small>'+(state.installEvt?'готово':'через меню Chrome')+'</small></button>'+
-  '<p style="font-size:11.5px;color:var(--paper-dim);margin-top:14px;text-align:center">РетроКарта 0.1 «Минская область» · данные хранятся на телефоне</p>',
-  mount(el){el.querySelectorAll('[data-nav]').forEach(b=>b.onclick=()=>openSheet(b.dataset.nav));
-    $('#miInstall').onclick=async()=>{if(state.installEvt){state.installEvt.prompt();state.installEvt=null}
-      else toast('Chrome: меню ⋮ → «Добавить на главный экран» / «Установить приложение»','info')}}});
-
-SHEETS.finds=()=>({title:'Мои точки · '+state.finds.length,html:
-  '<div class="row"><input id="findSearch" placeholder="Поиск по названию и заметке…" value="'+esc(state.filter.q)+'"><svg class="ic" style="color:var(--brass)"><use href="#i-search"/></svg></div>'+
-  '<div class="chips" id="catChips"><button data-c="all" class="'+(state.filter.cat==='all'?'sel':'')+'">Все</button>'+
-  Object.entries(CATS).map(([k,v])=>'<button data-c="'+k+'" class="'+(state.filter.cat===k?'sel':'')+'">'+v.n+'</button>').join('')+'</div>'+
-  '<div class="row" style="margin-bottom:10px"><select id="sortSel"><option value="new">Сначала новые</option><option value="old">Сначала старые</option><option value="name">По имени</option><option value="dist">По расстоянию'+(state.gps.pos?'':' (нужен GPS)')+'</option></select></div>'+
-  '<div id="findList">'+findListHtml()+'</div>'+
-  (state.finds.some(f=>f.demo)?'<button class="btn btn-ghost btn-sm block" id="demoClear" style="margin-top:6px">Убрать примеры</button>':''),
-  mount(el){const s=$('#findSearch');s.oninput=()=>{state.filter.q=s.value;$('#findList').innerHTML=findListHtml();bindList()};
-    $('#sortSel').value=state.filter.sort;$('#sortSel').onchange=e=>{state.filter.sort=e.target.value;$('#findList').innerHTML=findListHtml();bindList()};
-    $('#catChips').querySelectorAll('button').forEach(b=>b.onclick=()=>{state.filter.cat=b.dataset.c;renderSheet()});
-    const dc=$('#demoClear');if(dc)dc.onclick=clearDemo;bindList();
-    function bindList(){$('#findList').querySelectorAll('.fitem').forEach(it=>{it.onclick=e=>{if(e.target.closest('.nav-go'))return;openSheet('detail',{id:it.dataset.id})}});
-      $('#findList').querySelectorAll('.nav-go').forEach(b=>b.onclick=e=>{e.stopPropagation();const f=state.finds.find(x=>x.id===b.dataset.id);if(f)startNav(f)})}}});
-
-SHEETS.detail=d=>{const f=state.finds.find(x=>x.id===d.id);if(!f)return{title:'Точка',html:'<p>Точка удалена.</p>'};
-  const c=CATS[f.cat]||CATS.note,st=STATUS[f.status]||STATUS.new;
-  return{title:'Точка',html:
-  (f.photo?'<img class="detail-photo" src="'+f.photo+'" alt="">':'<div class="detail-ph"><svg class="ic"><use href="#'+c.i+'"/></svg></div>')+
-  '<div class="row" style="margin:10px 0 4px"><span class="fic" style="width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:'+c.hex+';color:#1d1509"><svg class="ic"><use href="#'+c.i+'"/></svg></span><h3 style="font-family:var(--fd);font-size:19px;flex:1">'+esc(f.name)+'</h3>'+(f.demo?'<span class="badge demo">пример</span>':'')+'</div>'+
-  '<div class="chips"><span class="badge">'+c.n+'</span>'+(f.era?'<span class="badge" style="border-color:'+(ERAS[f.era]||'var(--line)')+';color:'+(ERAS[f.era]||'var(--paper-dim)')+'">'+f.era+' век</span>':'')+'<span class="badge" style="border-color:'+st.hex+';color:'+st.hex+'">● '+st.n+'</span>'+(f.depth?'<span class="badge">глубина '+f.depth+' см</span>':'')+'</div>'+
-  (f.note?'<p style="font-size:14px;line-height:1.55;margin:8px 0">'+esc(f.note)+'</p>':'')+
-  '<div class="row" style="margin:10px 0"><span class="mono" id="dCoords">'+f.lat.toFixed(6)+', '+f.lng.toFixed(6)+'</span><button class="mini-x" id="dCopy" aria-label="Копировать"><svg class="ic" style="width:16px;height:16px"><use href="#i-copy"/></svg></button><span class="spacer"></span><small style="color:var(--paper-dim)">'+fmtDate(f.created)+'</small></div>'+
-  (f.status==='museum'?'<div class="law"><b>Наследие.</b> Не копай и не перемещай. Сфотографируй, запомни координаты и сообщи в ближайший музей или Институт истории НАН Беларуси.</div>':'')+
-  '<div class="grid2" style="margin-top:10px"><button class="btn btn-primary" id="dNav"><svg class="ic"><use href="#i-needle"/></svg>Вести</button><button class="btn" id="dShow"><svg class="ic"><use href="#i-target"/></svg>Показать</button><button class="btn" id="dEdit"><svg class="ic"><use href="#i-edit"/></svg>Править</button><button class="btn btn-danger" id="dDel"><svg class="ic"><use href="#i-trash"/></svg>Удалить</button></div>',
-  mount(){$('#dNav').onclick=()=>startNav(f);
-    $('#dShow').onclick=()=>{closeSheets();map.flyTo([f.lat,f.lng],Math.max(map.getZoom(),15))};
-    $('#dEdit').onclick=()=>openSheet('form',{id:f.id});
-    $('#dDel').onclick=()=>deleteFind(f);
-    $('#dCopy').onclick=async()=>{try{await navigator.clipboard.writeText(f.lat.toFixed(6)+', '+f.lng.toFixed(6));toast('Координаты скопированы','success')}catch(e){toast('Не удалось скопировать','warn')}}}};
-
-SHEETS.form=d=>{const f=d.id?state.finds.find(x=>x.id===d.id):null;
-  const lat=d.lat??(f?f.lat:map.getCenter().lat),lng=d.lng??(f?f.lng:map.getCenter().lng);
-  const cat=f?f.cat:'coins';
-  return{title:f?'Правка точки':'Новая точка',html:
-  '<label class="f">Название *</label><input id="fName" maxlength="80" placeholder="Напр.: Монеты у старой мельницы" value="'+esc(f?f.name:'')+'">'+
-  '<label class="f">Категория</label><div class="chips" id="fCat">'+Object.entries(CATS).map(([k,v])=>'<button data-c="'+k+'" class="'+(k===cat?'sel':'')+'">'+v.n+'</button>').join('')+'</div>'+
-  '<div class="grid2"><div><label class="f">Эпоха</label><select id="fEra"><option value="">—</option>'+Object.keys(ERAS).map(e=>'<option '+(f&&f.era===e?'selected':'')+'>'+e+'</option>').join('')+'</select></div>'+
-  '<div><label class="f">Статус</label><select id="fStatus">'+Object.entries(STATUS).map(([k,v])=>'<option value="'+k+'" '+(f&&f.status===k?'selected':'')+'>'+v.n+'</option>').join('')+'</select></div></div>'+
-  '<label class="f">Глубина, см (необязательно)</label><input id="fDepth" type="number" inputmode="numeric" min="0" max="500" value="'+(f&&f.depth?f.depth:'')+'">'+
-  '<label class="f">Заметка</label><textarea id="fNote" maxlength="1200" placeholder="Что видно на старинной карте, ориентиры, сигнал…">'+esc(f?f.note||'':'')+'</textarea>'+
-  '<label class="f">Фото</label><div class="row"><button class="btn btn-sm" id="fPhoto"><svg class="ic" style="width:17px;height:17px"><use href="#i-camera"/></svg>Снять / выбрать</button><button class="btn btn-sm btn-ghost" id="fPhotoDel" style="'+(f&&f.photo?'':'display:none')+'">Убрать фото</button></div><div id="fPrev">'+(f&&f.photo?'<img class="photo-prev" src="'+f.photo+'" alt="">':'')+'</div>'+
-  '<label class="f">Координаты</label><div class="row"><input id="fLat" class="mono" value="'+lat.toFixed(6)+'"><input id="fLng" class="mono" value="'+lng.toFixed(6)+'"><button class="btn btn-sm" id="fGps" title="По GPS"><svg class="ic" style="width:17px;height:17px"><use href="#i-gps"/></svg></button></div>'+
-  '<div class="grid2" style="margin-top:14px"><button class="btn btn-primary" id="fSave"><svg class="ic"><use href="#i-check"/></svg>Сохранить</button><button class="btn btn-ghost" id="fCancel">Отмена</button></div>',
-  mount(){let curCat=cat,photo=f?f.photo:null;
-    $('#fCat').querySelectorAll('button').forEach(b=>b.onclick=()=>{curCat=b.dataset.c;$('#fCat').querySelectorAll('button').forEach(x=>x.classList.toggle('sel',x===b))});
-    $('#fPhoto').onclick=()=>{const inp=document.createElement('input');inp.type='file';inp.accept='image/*';
-      inp.onchange=async()=>{if(!inp.files[0])return;try{photo=await downscale(inp.files[0],900);$('#fPrev').innerHTML='<img class="photo-prev" src="'+photo+'" alt="">';$('#fPhotoDel').style.display=''}catch(e){toast('Не удалось прочитать фото','danger')}};inp.click()};
-    $('#fPhotoDel').onclick=()=>{photo=null;$('#fPrev').innerHTML='';$('#fPhotoDel').style.display='none'};
-    $('#fGps').onclick=()=>{if(state.gps.pos){$('#fLat').value=state.gps.pos.lat.toFixed(6);$('#fLng').value=state.gps.pos.lng.toFixed(6);toast('Координаты по GPS подставлены','success')}else{state.pendingFormGps=true;startWatch();toast('Ждём сигнал GPS — координаты подставятся сами','info')}};
-    $('#fCancel').onclick=popSheet;
-    $('#fSave').onclick=async()=>{const name=$('#fName').value.trim();
-      if(!name){toast('Дай точке название','warn');$('#fName').focus();return}
-      const la=parseFloat($('#fLat').value),lo=parseFloat($('#fLng').value);
-      if(!isFinite(la)||!isFinite(lo)||Math.abs(la)>90||Math.abs(lo)>180){toast('Координаты неверные','warn');return}
-      const rec={id:f?f.id:uid(),name,cat:curCat,era:$('#fEra').value,status:$('#fStatus').value,
-        depth:parseInt($('#fDepth').value)||null,note:$('#fNote').value.trim(),photo,lat:la,lng:lo,
-        created:f?f.created:Date.now(),demo:false};
-      await saveFind(rec);popSheet()}}}};
-
-SHEETS.layers=()=>({title:'Слои',html:
-  '<div class="row" style="margin-bottom:4px"><span class="lab" style="font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--paper-dim)">Прозрачность</span><input type="range" id="opRange2" min="0" max="100" value="'+Math.round(state.set.opacity*100)+'"><span class="mono" id="opVal2">'+Math.round(state.set.opacity*100)+'%</span></div>'+
-  '<div class="tgl-row"><span class="grow">Шторка «тогда / сейчас»<small>двигай монету по экрану</small></span><button class="switch" id="swipeTgl2" aria-pressed="'+state.set.swipe+'"></button></div>'+
-  '<div id="layerList" style="margin-top:10px">'+(state.layers.length?state.layers.map(l=>
-    '<div class="card"><div class="row">'+eraSeal(l.era)+'<span class="grow" style="flex:1;min-width:0"><h4 style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">'+esc(l.name)+'</h4><p>'+(l.kind==='image'?'скан · привязан 4 углами':'тайлы XYZ/TMS')+(state.layerErr[l.id]>=4?' · <span style="color:var(--warn)">⚠ не грузится</span>':'')+'</p></span>'+
-    '<button class="mini-x l-eye" data-id="'+l.id+'" aria-label="Видимость"><svg class="ic" style="width:18px;height:18px;color:'+(l.visible?'var(--patina)':'var(--paper-dim)')+'"><use href="#'+(l.visible?'i-eye':'i-eye-off')+'"/></svg></button>'+
-    (l.kind==='image'?'<button class="mini-x l-fit" data-id="'+l.id+'" aria-label="Править углы"><svg class="ic" style="width:18px;height:18px"><use href="#i-fit"/></svg></button>':'')+
-    '<button class="mini-x l-del" data-id="'+l.id+'" aria-label="Удалить"><svg class="ic" style="width:18px;height:18px;color:var(--cinnabar)"><use href="#i-trash"/></svg></button></div></div>').join('')
-    :'<div class="empty"><svg class="rose"><use href="#i-rose"/></svg><p>Старинных слоёв пока нет.<br>Открой каталог или загрузи скан — привяжешь его прямо на карте.</p></div>')+'</div>'+
-  '<div class="grid2" style="margin-top:8px"><button class="btn btn-primary" id="addScanBtn"><svg class="ic"><use href="#i-upload"/></svg>Скан с телефона</button><button class="btn" id="addXyzBtn"><svg class="ic"><use href="#i-layers"/></svg>XYZ-ссылка</button></div>'+
-  '<button class="btn block" id="catBtn" style="margin-top:8px"><svg class="ic"><use href="#i-book"/></svg>Каталог карт Минской области</button>',
-  mount(){$('#opRange2').oninput=e=>setOpacity(e.target.value/100,true);
-    $('#swipeTgl2').onclick=()=>toggleSwipe();
-    $('#addScanBtn').onclick=()=>$('#fileScan').click();
-    $('#addXyzBtn').onclick=()=>openSheet('xyz');
-    $('#catBtn').onclick=()=>openSheet('catalog');
-    document.querySelectorAll('.l-eye').forEach(b=>b.onclick=()=>{const l=state.layers.find(x=>x.id===b.dataset.id);if(l)toggleLayer(l)});
-    document.querySelectorAll('.l-del').forEach(b=>b.onclick=()=>{const l=state.layers.find(x=>x.id===b.dataset.id);if(l)deleteLayer(l)});
-    document.querySelectorAll('.l-fit').forEach(b=>b.onclick=()=>{const l=state.layers.find(x=>x.id===b.dataset.id);
-      if(l)startFit(l.data,{corners:l.corners,name:l.name,era:l.era,layerId:l.id})})}});
-
-SHEETS.xyz=()=>({title:'Слой по ссылке',html:
-  '<p style="font-size:13px;color:var(--paper-dim);line-height:1.5">Вставь адрес тайлов привязанной карты (например, экспорт MapWarper). Формат: <span class="mono">…/{z}/{x}/{y}.png</span></p>'+
-  '<label class="f">Название *</label><input id="xName" placeholder="Шуберт, лист Минской губернии">'+
-  '<label class="f">URL тайлов *</label><input id="xUrl" class="mono" placeholder="https://…/{z}/{x}/{y}.png">'+
-  '<div class="tgl-row"><span class="grow">TMS (ось Y снизу)<small>включи, если карта «перевёрнута»</small></span><button class="switch" id="xTms" aria-pressed="false"></button></div>'+
-  '<div class="grid2"><div><label class="f">Эпоха</label><select id="xEra">'+Object.keys(ERAS).map(e=>'<option '+(e==='XIX'?'selected':'')+'>'+e+'</option>').join('')+'</select></div>'+
-  '<div><label class="f">Атрибуция</label><input id="xAttr" placeholder="Источник карты"></div></div>'+
-  '<button class="btn btn-primary block" id="xAdd" style="margin-top:14px"><svg class="ic"><use href="#i-check"/></svg>Добавить слой</button>',
-  mount(){$('#xTms').onclick=e=>{const b=e.currentTarget;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true')};
-    $('#xAdd').onclick=async()=>{const name=$('#xName').value.trim(),url=$('#xUrl').value.trim();
-      if(!name||!url.includes('{z}')||!url.includes('{x}')||!(url.includes('{y}')||url.includes('{-y}'))){toast('Нужны название и URL с {z}/{x}/{y}','warn');return}
-      const l={id:uid(),kind:'xyz',name,era:$('#xEra').value,url,tms:$('#xTms').getAttribute('aria-pressed')==='true',attr:$('#xAttr').value.trim(),visible:true,added:Date.now()};
-      state.layers.push(l);await dbPut('layers',l);showLayer(l);syncChrome();popSheet();toast('Слой «'+esc(name)+'» добавлен','success')}}});
-
-SHEETS.layerSave=()=>{const f=state.fit;return{title:'Сохранить слой',html:
-  '<label class="f">Название карты *</label><input id="lName" value="'+esc(f?f.name:'Старинная карта')+'">'+
-  '<label class="f">Эпоха</label><select id="lEra">'+Object.keys(ERAS).map(e=>'<option '+(f&&f.era===e?'selected':'')+'>'+e+'</option>').join('')+'</select>'+
-  '<p style="font-size:12.5px;color:var(--paper-dim);margin-top:10px;line-height:1.5">Привязка 4 углами — черновая: точность зависит от того, насколько аккуратно совмещены углы. Для точной привязки по многим точкам используй MapWarper (см. «Справка»).</p>'+
-  '<button class="btn btn-primary block" id="lSave" style="margin-top:12px"><svg class="ic"><use href="#i-check"/></svg>Сохранить слой</button>',
-  mount(){$('#lSave').onclick=()=>{const n=$('#lName').value.trim();if(!n){toast('Дай слою название','warn');return}commitLayerSave(n,$('#lEra').value)}}}};
-
-const CATALOG=[
-  {era:'XIX',t:'Шуберт · 3-вёрстка',y:'1846–1863',d:'Военно-топографическая карта западных губерний: деревни, хутора, корчмы, мельницы, старые дороги Минской губернии. Главная карта кладоискателя.',links:[['etomesto.ru','https://etomesto.ru'],['Викисклад: листы','https://commons.wikimedia.org/w/index.php?search=Schubert+Minsk&title=Special:MediaSearch&type=image']]},
-  {era:'XIX',t:'Стрельбицкий · 10-вёрстка',y:'1865–1871',d:'Специальная карта Европейской России. Обзорнее Шуберта: удобна для поиска исчезнувших сёл и трактов по всей области.',links:[['etomesto.ru','https://etomesto.ru'],['retromap.ru','http://retromap.ru']]},
-  {era:'XVII',t:'Карта ВКЛ Радзивилла',y:'1613',d:'Гравюра Маковского — подробнейшая карта наших земель XVII века. Привязка приблизительная: эпоха «на глаз», погрешность километры.',links:[['Викисклад','https://commons.wikimedia.org/w/index.php?search=Radziwill+map+1613&title=Special:MediaSearch&type=image'],['Polona','https://polona.pl']],load:true},
-  {era:'XX',t:'Польские WIG 1:100k',y:'1920–1930-е',d:'Западная Беларусь в составе Польши: хутора, окопы ПМВ, узкоколейки. Сканы бесплатны, многие уже привязаны.',links:[['mapywig.org','https://mapywig.org']]},
-  {era:'XX',t:'Двухвёрстка и ранние РККА',y:'1890–1930-е',d:'Двухвёрстка Европейской России и ранние советские листы — мост между империей и современностью.',links:[['etomesto.ru','https://etomesto.ru'],['loadmap.net','https://loadmap.net']]},
-  {era:'XVII',t:'Атласы Блау и Янссониуса',y:'1630–1660-е',d:'«Великий атлас» Амстердама: Литва и Московия. Красивы и историчны, но схематичны — только как ориентир эпохи.',links:[['Викисклад','https://commons.wikimedia.org/w/index.php?search=Blaeu+Lithuania&title=Special:MediaSearch&type=image'],['Polona','https://polona.pl']]}];
-SHEETS.catalog=()=>({title:'Каталог карт',html:
-  '<p style="font-size:13px;color:var(--paper-dim);line-height:1.5;margin-bottom:10px">Реальные архивы по Минской области. Скачай скан листа в телефон → «Скан с телефона» в Слоях → привяжи 4 углами. Часть функций etomesto платная — смотри условия архива.</p>'+
-  CATALOG.map((c,i)=>'<div class="card"><div class="row">'+eraSeal(c.era)+'<span style="flex:1"><h4>'+c.t+'</h4><p style="font-family:var(--fm);font-size:11px;color:var(--brass)">'+c.y+'</p></span></div><p style="margin:7px 0 9px">'+c.d+'</p><div class="chips">'+c.links.map(l=>'<a class="btn btn-sm" href="'+l[1]+'" target="_blank" rel="noopener">'+l[0]+' <svg class="ic" style="width:14px;height:14px"><use href="#i-ext"/></svg></a>').join('')+(c.load?'<button class="btn btn-sm btn-primary" id="loadRadz"><svg class="ic" style="width:15px;height:15px"><use href="#i-download"/></svg>Загрузить в приложение</button>':'')+'</div></div>').join('')+
-  '<button class="btn block" id="howTie"><svg class="ic"><use href="#i-fit"/></svg>Как привязать карту точно?</button>',
-  mount(){$('#howTie').onclick=()=>openSheet('help');
-    const b=$('#loadRadz');if(b)b.onclick=loadRadziwill}});
-
-const RADZ_FILES=['Radziwill map 1613.jpg','Radziwill-map-1613.jpg','Map of the Grand Duchy of Lithuania (1613).jpg','Magni Ducatus Lithuaniae, et Regionum Adiacentium exacta Descriptio.jpg'];
-async function loadRadziwill(){toast('Ищу карту 1613 года на Викискладе…','info');
-  for(const name of RADZ_FILES){const url='https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(name)+'?width=2200';
-    try{const ctl=new AbortController();const tm=setTimeout(()=>ctl.abort(),12000);
-      const r=await fetch(url,{signal:ctl.signal});clearTimeout(tm);
-      if(!r.ok)continue;const blob=await r.blob();if(!blob.type.startsWith('image'))continue;
-      const data=await downscale(new File([blob],'radz.jpg',{type:blob.type}),2200);
-      startFit(data,{name:'Карта ВКЛ Радзивилла, 1613',era:'XVII'});
-      toast('Карта загружена. Совмести углы: Вильно, Минск, Слуцк — с современными городами.','success');return}
-    catch(e){}}
-  toast('Автозагрузка не удалась (сеть или имя файла). Открой Викисклад, сохрани скан и загрузи через «Скан с телефона».','warn');
-  openSheet('catalog')}
-
-SHEETS.offline=()=>({title:'Офлайн-карты',html:
-  '<p style="font-size:13px;color:var(--paper-dim);line-height:1.5">Скачай тайлы видимого района заранее (дома по Wi-Fi) — в поле карта откроется без сети. Скачивается текущая подложка.</p>'+
-  '<label class="f">Глубина проработки</label><select id="offDepth"><option value="1">+1 уровень (быстро)</option><option value="2" selected>+2 уровня (рекомендую)</option><option value="3">+3 уровня (детально, дольше)</option></select>'+
-  '<div class="row" style="margin:10px 0"><span class="grow" style="flex:1;font-size:13.5px">Район: <span class="mono" id="offEst">…</span></span><button class="btn btn-sm" id="offCalc">По текущему экрану</button></div>'+
-  '<div class="prog"><i id="offBar"></i></div><div class="row"><span class="mono" id="offPct" style="flex:1">—</span></div>'+
-  '<div class="grid2" style="margin-top:10px"><button class="btn btn-primary" id="offStart"><svg class="ic"><use href="#i-cloud"/></svg>Скачать</button><button class="btn btn-ghost" id="offCancel" disabled>Отмена</button></div>'+
-  '<hr class="dash"><div class="row"><span class="grow" style="flex:1;font-size:13px;color:var(--paper-dim)" id="offStore">…</span><button class="btn btn-sm btn-danger" id="offClear">Очистить кэш карт</button></div>'+
-  (!isSecureContext?'<div class="law"><b>Нужен https.</b> Офлайн и GPS работают, когда приложение открыто по адресу GitHub Pages, а не как локальный файл.</div>':''),
-  mount(){let cancel=false,running=false;
-    const calc=()=>{const z=map.getZoom(),d=parseInt($('#offDepth').value);let n=0;
-      for(let k=0;k<=d;k++)n+=tileCount(map.getBounds(),z+k);
-      n=Math.min(n,600);$('#offEst').textContent='≈ '+n+' тайлов';return n};
-    calc();$('#offCalc').onclick=calc;$('#offDepth').onchange=calc;
-    if(navigator.storage&&navigator.storage.estimate)navigator.storage.estimate().then(e=>{$('#offStore').textContent='Занято: '+((e.usage||0)/1048576).toFixed(1)+' МБ из '+((e.quota||0)/1073741824).toFixed(1)+' ГБ'});
-    $('#offStart').onclick=async()=>{if(running)return;running=true;cancel=false;
-      $('#offStart').disabled=true;$('#offCancel').disabled=false;
-      const z=map.getZoom(),d=parseInt($('#offDepth').value);let urls=[];
-      for(let k=0;k<=d;k++)urls=urls.concat(tileUrls(map.getBounds(),z+k));
-      urls=urls.slice(0,600);const total=urls.length;let done=0,err=0;
-      const cache=await caches.open(RK_TILES);
-      for(let i=0;i<urls.length;i+=6){if(cancel)break;
-        await Promise.all(urls.slice(i,i+6).map(async u=>{try{const r=await fetch(u,{mode:'cors'});if(r.ok)await cache.put(u,r);else err++}catch(e){err++}done++}));
-        $('#offBar').style.width=Math.round(done/total*100)+'%';
-        $('#offPct').textContent=done+' / '+total+(err?' · ошибок: '+err:'')}
-      running=false;$('#offStart').disabled=false;$('#offCancel').disabled=true;
-      toast(cancel?'Загрузка остановлена ('+done+' тайлов)':'Район скачан: '+done+' тайлов'+(err?', ошибок '+err:''),cancel?'warn':'success')};
-    $('#offCancel').onclick=()=>{cancel=true};
-    $('#offClear').onclick=async()=>{await caches.delete(RK_TILES);toast('Кэш карт очищен','info')}}});
-function tileXY(b,z){const n=2**z,cl=lat=>Math.max(-85.05,Math.min(85.05,lat));
-  const x=lng=>Math.floor((lng+180)/360*n);
-  const y=lat=>{const r=cl(lat)*Math.PI/180;return Math.floor((1-Math.log(Math.tan(r)+1/Math.cos(r))/Math.PI)/2*n)};
-  return {x0:Math.max(0,x(b.getWest())),x1:Math.min(n-1,x(b.getEast())),y0:Math.max(0,y(b.getNorth())),y1:Math.min(n-1,y(b.getSouth()))}}
-function tileCount(b,z){if(z>19)z=19;const t=tileXY(b,z);return Math.max(0,t.x1-t.x0+1)*Math.max(0,t.y1-t.y0+1)}
-function tileUrls(b,z){if(z>19)return [];const t=tileXY(b,z),out=[];
-  const tpl=state.set.base==='sat'?'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}':'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
-  for(let x=t.x0;x<=t.x1;x++)for(let y=t.y0;y<=t.y1;y++)out.push(tpl.replace('{z}',z).replace('{x}',x).replace('{y}',y));
-  return out}
-
-SHEETS.data=()=>({title:'Экспорт и импорт',html:
-  '<p style="font-size:13px;color:var(--paper-dim);line-height:1.5">Точки хранятся только на этом телефоне. Делай резервную копию перед чисткой браузера. GPX откроется в любом навигаторе.</p>'+
-  '<div class="grid2" style="margin-top:12px"><button class="btn btn-primary" id="expJson"><svg class="ic"><use href="#i-download"/></svg>Копия JSON</button><button class="btn" id="expGpx"><svg class="ic"><use href="#i-download"/></svg>Для навигатора GPX</button></div>'+
-  '<hr class="dash"><button class="btn block" id="impBtn"><svg class="ic"><use href="#i-upload"/></svg>Импорт из JSON-копии</button>'+
-  '<p style="font-size:12px;color:var(--paper-dim);margin-top:10px">Сканы слоёв в копию не входят (они крупные) — сохраняй исходные файлы отдельно.</p>',
-  mount(){$('#expJson').onclick=()=>{download('retrokarta-backup.json',JSON.stringify({app:'retrokarta',v:1,finds:state.finds},null,1),'application/json');toast('Копия сохранена в Загрузки','success')};
-    $('#expGpx').onclick=()=>{const w=state.finds.map(f=>' <wpt lat="'+f.lat.toFixed(6)+'" lon="'+f.lng.toFixed(6)+'"><name>'+esc(f.name)+'</name><desc>'+esc((CATS[f.cat]||{}).n+' | '+(f.note||''))+'</desc></wpt>').join('\n');
-      download('retrokarta-points.gpx','<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="RetroKarta" xmlns="http://www.topografix.com/GPX/1/1">\n'+w+'\n</gpx>','application/gpx+xml');toast('GPX сохранён в Загрузки','success')};
-    $('#impBtn').onclick=()=>$('#fileImport').click()}});
-
-SHEETS.settings=()=>({title:'Настройки',html:
-  '<div class="tgl-row"><span class="grow">Круг точности GPS<small>показывать погрешность вокруг метки</small></span><button class="switch" id="setAcc" aria-pressed="'+state.set.acc+'"></button></div>'+
-  '<div class="tgl-row"><span class="grow">Не гасить экран<small>пока приложение открыто (для поля)</small></span><button class="switch" id="setWake" aria-pressed="'+state.set.wake+'"></button></div>'+
-  '<div class="tgl-row"><span class="grow">Подложка по умолчанию<small>сейчас: '+(state.set.base==='sat'?'спутник':'схема')+'</small></span><button class="btn btn-sm" id="setBase">Сменить</button></div>'+
-  '<hr class="dash">'+
-  '<button class="btn block" id="setDemo" '+(state.finds.some(f=>f.demo)?'':'disabled')+'>Убрать примеры точек</button>'+
-  '<button class="btn btn-danger block" id="setReset" style="margin-top:8px"><svg class="ic"><use href="#i-trash"/></svg>Сбросить всё приложение</button>'+
-  '<div class="law"><b>Помни:</b> поиск археологических предметов с металлодетектором в Беларуси без разрешения запрещён. Уважай наследие — наблюдай, фиксируй, сообщай в музей.</div>'+
-  '<p style="font-size:11.5px;color:var(--paper-dim);text-align:center;margin-top:8px">РетроКарта 0.1 «Минская область» · сделано для поля</p>',
-  mount(){$('#setAcc').onclick=e=>{state.set.acc=!state.set.acc;e.currentTarget.setAttribute('aria-pressed',state.set.acc);saveSet();
-      if(state.gps.pos)onPos({coords:{latitude:state.gps.pos.lat,longitude:state.gps.pos.lng,accuracy:state.gps.pos.acc}})};
-    $('#setWake').onclick=async e=>{const on=!state.set.wake;
-      if(on){try{state.wakeSentinel=await navigator.wakeLock.request('screen');state.set.wake=true}catch(err){toast('Экран-контроль не поддерживается этим браузером','warn');return}}
-      else{if(state.wakeSentinel){state.wakeSentinel.release();state.wakeSentinel=null}state.set.wake=false}
-      e.currentTarget.setAttribute('aria-pressed',state.set.wake);saveSet()};
-    $('#setBase').onclick=()=>{toggleBase();renderSheet()};
-    $('#setDemo').onclick=clearDemo;
-    $('#setReset').onclick=()=>{if(confirm('Удалить ВСЕ точки, слои и настройки? Это нельзя отменить.')){(async()=>{await dbClear('finds');await dbClear('layers');localStorage.clear();await caches.delete(RK_TILES);location.reload()})()}}}});
-
-SHEETS.help=()=>({title:'Справка и закон',html:
-  '<div class="card"><h4>Жесты</h4><p>Долгое нажатие на карту → новая точка. Кнопка ⇹ → шторка «тогда/сейчас»: двигай монету. Ползунок → прозрачность старинного слоя. 📏 → тапай точки, меряю расстояние.</p></div>'+
-  '<div class="card"><h4>Точная привязка скана (MapWarper)</h4><p>1) В Chrome открой <a href="https://mapwarper.net" target="_blank" rel="noopener">mapwarper.net</a> (включи «Версия для ПК» в меню), зарегистрируйся. 2) Upload — загрузи скан. 3) Rectify — расставь 6–10 одинаковых точек на старой и новой карте (церкви, мосты, перекрёстки), Save. 4) Export → Tiles: получишь ссылку вида <span class="mono">…/maps/tile/ID/{z}/{x}/{y}.png</span> — вставь её в «Слои → XYZ-ссылка». Так привязка идёт по многим точкам и карта «вытягивается» точно.</p></div>'+
-  '<div class="card"><h4>Честная точность</h4><p>Шуберт и Стрельбицкий после хорошей привязки дают десятки–сотни метров. Карты XVII–XVIII веков рисовались без геодезии — только ориентир, погрешность километры. Копай головой, а не лопатой: старая карта — подсказка, не гарантия.</p></div>'+
-  '<div class="law"><b>Закон Беларуси.</b> Поиск археологических предметов с металлодетектором без разрешения (открытого листа) запрещён и наказуем. Археологические памятники и их охранные зоны трогать нельзя. Случайную находку-наследие не перемещай — зафиксируй координаты и сообщи в музей или Институт истории НАН. Слой охранных зон появится в следующей версии.</div>'+
-  '<div class="card"><h4>Источники</h4><p>Подложки: OpenStreetMap, Esri World Imagery. Архивы: etomesto.ru, retromap.ru, mapywig.org, Polona, Викисклад. Уважай условия архивов.</p></div>'});
-
-/* ---------- chrome sync ---------- */
-function setOpacity(v,fromSheet){state.set.opacity=v;histPane.style.opacity=v;saveSet();
-  const pct=Math.round(v*100)+'%';
-  if(!fromSheet)$('#opacityRange').value=Math.round(v*100);
-  $('#opacityVal').textContent=pct;
-  const r2=$('#opRange2');if(r2&&!fromSheet)r2.value=Math.round(v*100);
-  const v2=$('#opVal2');if(v2)v2.textContent=pct}
-function toggleSwipe(){state.set.swipe=!state.set.swipe;saveSet();applySwipe();syncChrome();refreshTopIf('layers');
-  if(state.set.swipe&&!anyHistVisible())toast('Сначала добавь и включи старинный слой','info')}
-function toggleBase(){state.set.base=state.set.base==='sat'?'osm':'sat';saveSet();
-  map.removeLayer(activeBase);activeBase=baseLayers[state.set.base];activeBase.addTo(map);activeBase.bringToBack();syncChrome()}
-function syncChrome(){const has=state.layers.length>0;
-  $('#noLayerCta').style.display=has?'none':'';
-  ['#opLab','#opacityRange','#opacityVal','#swipeBtn'].forEach(s=>$(s).style.display=has?'':'none');
-  $('#swipeBtn').setAttribute('aria-pressed',state.set.swipe?'true':'false');
-  $('#baseIc').innerHTML='<use href="#'+(state.set.base==='sat'?'i-map':'i-sat')+'"/>';
-  $('#findsCount').textContent=state.finds.length;
-  $('#opacityRange').value=Math.round(state.set.opacity*100);
-  $('#opacityVal').textContent=Math.round(state.set.opacity*100)+'%';
-  gpsChip();syncGpsBtn()}
-
-/* ---------- global bindings ---------- */
-function bindUI(){
-  $('#zoomIn').onclick=()=>map.zoomIn();$('#zoomOut').onclick=()=>map.zoomOut();
-  $('#gpsBtn').onclick=onGpsTap;
-  $('#homeBtn').onclick=()=>map.fitBounds(OBLAST);
-  $('#menuBtn').onclick=()=>openSheet('menu');
-  $('#layersBtn').onclick=()=>openSheet('layers');
-  $('#baseBtn').onclick=toggleBase;
-  $('#findsBtn').onclick=()=>openSheet('finds');
-  $('#measureBtn').onclick=()=>setMeasure(!state.measure.on);
-  $('#swipeBtn').onclick=toggleSwipe;
-  $('#noLayerCta').onclick=()=>openSheet('catalog');
-  $('#opacityRange').oninput=e=>setOpacity(e.target.value/100,false);
-  $('#addBtn').onclick=()=>{closeSheets();setAddMode(true);toast('Наведи центр карты на место и жми «Здесь»','info')};
-  $('#addHere').onclick=()=>{const c=map.getCenter();openFindForm({lat:c.lat,lng:c.lng})};
-  $('#addGps').onclick=()=>{if(state.gps.pos)openFindForm({lat:state.gps.pos.lat,lng:state.gps.pos.lng});
-    else{state.pendingFormGps=true;startWatch();const c=map.getCenter();openFindForm({lat:c.lat,lng:c.lng});toast('Ждём GPS — координаты подставятся сами','info')}};
-  $('#addCancel').onclick=()=>setAddMode(false);
-  $('#sheetClose').onclick=()=>closeSheets();
-  $('#sheetBack').onclick=popSheet;
-  $('#sheetBackdrop').onclick=()=>closeSheets();
-  $('#fileScan').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;
-    try{const data=await downscale(f,2200);startFit(data,{name:f.name.replace(/\.[^.]+$/,'').slice(0,60)||'Старинная карта'})}
-    catch(err){toast('Не удалось прочитать изображение','danger')}};
-  $('#fileImport').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;
-    try{const j=JSON.parse(await f.text());if(!Array.isArray(j.finds))throw 0;let n=0;
-      for(const r of j.finds){if(!r||typeof r.lat!=='number'||typeof r.lng!=='number'||!r.name)continue;
-        const rec={id:r.id||uid(),name:String(r.name).slice(0,80),cat:CATS[r.cat]?r.cat:'note',era:ERAS[r.era]?r.era:'',
-          status:STATUS[r.status]?r.status:'new',depth:r.depth||null,note:String(r.note||'').slice(0,1200),
-          photo:typeof r.photo==='string'&&r.photo.startsWith('data:image')?r.photo:null,
-          lat:r.lat,lng:r.lng,created:r.created||Date.now(),demo:!!r.demo};
-        if(!state.finds.some(x=>x.id===rec.id)){state.finds.push(rec);await dbPut('finds',rec);n++}}
-      rebuildMarkers();refreshTopIf('finds');toast('Импортировано точек: '+n,'success')}
-    catch(err){toast('Файл не похож на копию РетроКарты','danger')}};
-  $('#onboardStart').onclick=()=>{$('#onboard').classList.remove('on');try{localStorage.setItem(LS_SEEN,'1')}catch(e){}};
-  $('#onboardCatalog').onclick=()=>{$('#onboardStart').click();openSheet('catalog')};
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(state.fit)cancelFit();else if(state.addMode)setAddMode(false);else if(state.stack.length)popSheet()}});
-  window.addEventListener('online',()=>{$('#netDot').classList.remove('off');toast('Сеть появилась','success')});
-  window.addEventListener('offline',()=>{$('#netDot').classList.add('off');toast('Нет сети — работаю из кэша','warn')});
-  window.addEventListener('deviceorientationabsolute',headingHandler);
-  window.addEventListener('deviceorientation',headingHandler);
-  document.addEventListener('visibilitychange',async()=>{if(document.visibilityState==='visible'&&state.set.wake){try{state.wakeSentinel=await navigator.wakeLock.request('screen')}catch(e){}}});
-  window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();state.installEvt=e});
-  window.addEventListener('appinstalled',()=>toast('РетроКарта установлена на телефон','success'));
-  matchMedia('(min-width:920px)').addEventListener('change',()=>{map.invalidateSize();if(isDesk()&&!state.stack.length)openSheet('layers');$('#sheetBackdrop').classList.toggle('on',!isDesk()&&state.stack.length>0)});
-  if(!navigator.onLine)$('#netDot').classList.add('off');
-}
-
-/* ---------- PWA plumbing ---------- */
-function makeIcon(sz){const c=document.createElement('canvas');c.width=c.height=sz;const x=c.getContext('2d');
-  const g=x.createRadialGradient(sz*.4,sz*.35,sz*.1,sz*.5,sz*.5,sz*.7);g.addColorStop(0,'#352a17');g.addColorStop(1,'#171208');
-  x.fillStyle=g;x.fillRect(0,0,sz,sz);
-  x.strokeStyle='#d9a13c';x.lineWidth=sz*.03;x.beginPath();x.arc(sz/2,sz/2,sz*.36,0,7);x.stroke();
-  const R=sz*.34,r=sz*.09;
-  for(let i=0;i<8;i++){const a=i*Math.PI/4-Math.PI/2,len=i%2?r*1.9:R;
-    x.fillStyle=i%2?'#8a6a2a':'#f2c14e';x.beginPath();
-    x.moveTo(sz/2+Math.cos(a)*len,sz/2+Math.sin(a)*len);
-    x.lineTo(sz/2+Math.cos(a+.35)*r,sz/2+Math.sin(a+.35)*r);
-    x.lineTo(sz/2+Math.cos(a-.35)*r,sz/2+Math.sin(a-.35)*r);x.closePath();x.fill()}
-  x.fillStyle='#e8503a';x.beginPath();x.arc(sz/2,sz/2,sz*.055,0,7);x.fill();
-  return c.toDataURL('image/png')}
-function injectManifest(){const i192=makeIcon(192),i512=makeIcon(512);
-  const base=location.href.split('#')[0].split('?')[0];const dir=base.endsWith('/')?base:base.replace(/[^/]*$/,'');
-  const man={name:'РетроКарта — старинные карты Беларуси',short_name:'РетроКарта',lang:'ru',id:dir,
-    start_url:base,scope:dir,display:'standalone',orientation:'any',background_color:'#171208',theme_color:'#171208',
-    icons:[{src:i192,sizes:'192x192',type:'image/png',purpose:'any'},{src:i512,sizes:'512x512',type:'image/png',purpose:'any maskable'}]};
-  const l=document.createElement('link');l.rel='manifest';l.href='data:application/manifest+json,'+encodeURIComponent(JSON.stringify(man));document.head.appendChild(l);
-  const a=document.createElement('link');a.rel='apple-touch-icon';a.href=i192;document.head.appendChild(a)}
-function regSW(){if(!('serviceWorker'in navigator)||!isSecureContext)return;
-  navigator.serviceWorker.register('sw.js').then(reg=>{
-    reg.addEventListener('updatefound',()=>{const w=reg.installing;if(!w)return;
-      w.addEventListener('statechange',()=>{if(w.state==='installed'&&navigator.serviceWorker.controller)
-        toast('Готова новая версия','info',{label:'Обновить',fn:()=>w.postMessage('SKIP_WAITING')})})})}).catch(()=>{});
-  let reloaded=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!reloaded){reloaded=true;location.reload()}})}
-
-/* ---------- boot ---------- */
-(async function boot(){
-  if(!window.L){$('#bootError').classList.add('on');return}
-  loadSet();await openDB();
-  if(memOnly)toast('Хранилище браузера ограничено — данные могут не сохраниться между сессиями','warn');
-  state.finds=await dbAll('finds');state.layers=await dbAll('layers');
-  let seeded=false;try{seeded=localStorage.getItem(LS_SEED)==='1'}catch(e){}
-  if(!seeded&&!state.finds.length){state.finds=seedFinds();for(const f of state.finds)await dbPut('finds',f);
-    try{localStorage.setItem(LS_SEED,'1')}catch(e){}}
-  initMap();restoreLayers();rebuildMarkers();bindUI();syncChrome();updatePaneBox();
-  injectManifest();regSW();
-  let seen=false;try{seen=localStorage.getItem(LS_SEEN)==='1'}catch(e){}
-  if(!seen)$('#onboard').classList.add('on');
-  else if(isDesk())openSheet('layers');
-  if(!isSecureContext)setTimeout(()=>toast('Открой приложение по https-адресу GitHub Pages — тогда заработают GPS и офлайн','warn'),1200);
-})();
-</script>
+<script src="app1.js"></script>
+<script src="app2.js"></script>
 </body>
 </html>
