@@ -1,0 +1,18 @@
+{
+  "name": "РетроКарта — старинные карты Беларуси",
+  "short_name": "РетроКарта",
+  "description": "Старинные карты XVII–XX века поверх современной карты Минской области. GPS, офлайн, точки находок.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#171208",
+  "theme_color": "#171208",
+  "categories": ["maps", "utilities"],
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
