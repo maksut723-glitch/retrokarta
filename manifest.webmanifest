@@ -3,6 +3,7 @@
   "short_name": "РетроКарта",
   "description": "Старинные карты XVII–XX века поверх современной карты Минской области. GPS, офлайн, точки находок.",
   "lang": "ru",
+  "id": "/retrokarta/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
