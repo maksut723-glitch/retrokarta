@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.maksut723_glitch.twa",
+    "sha256_cert_fingerprints": ["49:F3:41:64:A7:4E:ED:8D:1E:EB:62:3D:FA:DF:AC:D8:68:ED:1A:CA:8E:66:F1:AC:39:51:E0:39:00:40:FB:6E"]
+  }
+}]
