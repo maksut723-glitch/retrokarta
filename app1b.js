@@ -14,6 +14,14 @@ SHEETS.menu=()=>({title:'Меню',html:
     $('#miInstall').onclick=async()=>{if(state.installEvt){state.installEvt.prompt();state.installEvt=null}
       else toast('Chrome: меню ⋮ → «Добавить на главный экран» / «Установить приложение»','info')}}});
 
+function isInProtectedZone(lat, lng){
+  for(const z of PROTECTED_ZONES){
+    const d = hav({lat,lng}, {lat:z.lat, lng:z.lng});
+    if(d <= z.radius_km * 1000) return z; // вернули зону, если точка внутри
+  }
+  return null;
+}
+
 SHEETS.finds=()=>({title:'Мои точки · '+state.finds.length,html:
   '<div class="row"><input id="findSearch" placeholder="Поиск по названию и заметке…" value="'+esc(state.filter.q)+'"><svg class="ic" style="color:var(--brass)"><use href="#i-search"/></svg></div>'+
   '<div class="chips" id="catChips"><button data-c="all" class="'+(state.filter.cat==='all'?'sel':'')+'">Все</button>'+
