@@ -202,4 +202,59 @@ hr.dash{border:none;border-top:1px dashed var(--line);margin:12px 0}
   .leaflet-top.leaflet-left{top:8px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* ===== АДАПТАЦИЯ ПОД РАЗНЫЕ ЭКРАНЫ ===== */
+@media (max-width:480px){
+  #dock{padding:8px 10px;gap:7px}
+  #dockRowB{flex-wrap:wrap}
+  #dockRowB .btn{min-height:42px;padding:9px 11px;font-size:13px;flex:1 1 calc(50% - 4px)}
+  #addBtn{flex:1 1 100%!important;order:-1}
+  #findsCount{font-size:10px;padding:1px 6px}
+  #brand{left:6px;right:6px;gap:6px}
+  .plaque{padding:5px 9px 5px 6px}
+  .plaque b{font-size:16px}
+  .plaque small{font-size:9px}
+  .chip{font-size:11px;padding:5px 8px}
+  #gpsChip{max-width:90px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .icon-btn{width:40px;height:40px;border-radius:11px}
+  #rail{right:6px;gap:6px}
+  #noLayerCta{font-size:12px;padding:7px 9px}
+  #opacityRange{height:30px}
+  #sheetBody{padding:10px 12px calc(14px + env(safe-area-inset-bottom))}
+  #onboard .box{padding:16px 14px}
+  #onboard h1{font-size:22px}
+  .step p{font-size:12.5px}
+  .grid2{grid-template-columns:1fr}
+}
+@media (min-width:481px) and (max-width:768px){
+  #dock{padding:9px 11px}
+  #dockRowB .btn{min-height:44px;font-size:13.5px}
+  .plaque b{font-size:18px}
+  #rail{top:calc(50% - 20px)}
+}
+@media (min-height:900px){
+  #rail{top:45%}
+  #dock{bottom:calc(14px + env(safe-area-inset-bottom))}
+}
+@media (max-height:680px){
+  #rail{top:auto;bottom:calc(var(--dock-h) + 20px);transform:none;flex-direction:row;right:10px;left:10px;justify-content:center}
+  #dock{--dock-h:96px}
+  #dockRowA{min-height:30px}
+  #dockRowB .btn{min-height:40px;padding:8px 10px;font-size:12.5px}
+  #onboard .box{max-height:82vh;padding:14px 12px}
+  #onboard h1{font-size:20px}
+  .step{margin:8px 0}
+  .step .n{width:26px;height:26px;font-size:13px}
+  .step p{font-size:12px;line-height:1.4}
+}
+@media (orientation:landscape) and (max-height:500px){
+  #brand{top:4px}
+  #rail{flex-direction:row;top:auto;bottom:8px;left:50%;transform:translateX(-50%);right:auto}
+  #dock{display:none}
+  #sheet{max-height:85vh;width:min(420px,90vw);left:auto;right:8px;top:8px;bottom:8px;border-radius:16px}
+}
+@supports (height:100dvh){
+  html,body{height:100dvh}
+  #map{position:absolute;inset:0}
+}
+/* ===== конец адаптации ===== */
 /* RK_CSS_END */
