@@ -20,12 +20,27 @@ SHEETS.form=d=>{const f=d.id?state.finds.find(x=>x.id===d.id):null;
     $('#fPhotoDel').onclick=()=>{photo=null;$('#fPrev').innerHTML='';$('#fPhotoDel').style.display='none'};
     $('#fGps').onclick=()=>{if(state.gps.pos){$('#fLat').value=state.gps.pos.lat.toFixed(6);$('#fLng').value=state.gps.pos.lng.toFixed(6);toast('Координаты по GPS подставлены','success')}else{state.pendingFormGps=true;startWatch();toast('Ждём сигнал GPS — координаты подставятся сами','info')}};
     $('#fCancel').onclick=popSheet;
-    $('#fSave').onclick=async()=>{const name=$('#fName').value.trim();
-      if(!name){toast('Дай точке название','warn');$('#fName').focus();return}
-      const la=parseFloat($('#fLat').value),lo=parseFloat($('#fLng').value);
-      if(!isFinite(la)||!isFinite(lo)||Math.abs(la)>90||Math.abs(lo)>180){toast('Координаты неверные','warn');return}
-      const rec={id:f?f.id:uid(),name,cat:curCat,era:$('#fEra').value,status:$('#fStatus').value,
-        depth:parseInt($('#fDepth').value)||null,note:$('#fNote').value.trim(),photo,lat:la,lng:lo,
-        created:f?f.created:Date.now(),demo:false};
-      await saveFind(rec);popSheet()}}}};
+   $('#fSave').onclick=async()=>{
+  const name=$('#fName').value.trim();
+  if(!name){toast('Дай точке название','warn');$('#fName').focus();return}
+  
+  const la=parseFloat($('#fLat').value), lo=parseFloat($('#fLng').value);
+  if(!isFinite(la)||!isFinite(lo)||Math.abs(la)>90||Math.abs(lo)>180){
+    toast('Координаты неверные','warn');return
+  }
+  
+  // === ПРОВЕРКА ЗАЩИЩЁННОЙ ЗОНЫ ===
+  const zone = isInProtectedZone(la, lo);
+  if(zone){
+    // Показываем предупреждение вместо сохранения
+    openSheet('blocked', {zone, lat:la, lng:lo});
+    return;
+  }
+  
+  // Если всё чисто — сохраняем как раньше
+  const rec={id:f?f.id:uid(),name,cat:curCat,era:$('#fEra').value,status:$('#fStatus').value,
+    depth:parseInt($('#fDepth').value)||null,note:$('#fNote').value.trim(),photo,lat:la,lng:lo,
+    created:f?f.created:Date.now(),demo:false};
+  await saveFind(rec);popSheet()
+};
 /* RK_APP1D_END */
