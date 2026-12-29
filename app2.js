@@ -144,6 +144,50 @@ SHEETS.help=()=>({title:'Справка и закон',html:
   '<div class="card"><h4>Источники</h4><p>Подложки: OpenStreetMap, Esri World Imagery. Архивы: etomesto.ru, retromap.ru, mapywig.org, Polona, Викисклад. Уважай условия архивов.</p></div>'});
 
 /* ---------- chrome sync ---------- */
+
+SHEETS.blocked=d=>{
+  const {zone, lat, lng} = d;
+  return {
+    title: '🔒 Доступ ограничен',
+    html: `
+      <div class="law" style="border-left-color:#e8503a;background:rgba(232,80,58,.1)">
+        <b>${esc(zone.name)}</b><br>
+        Тип: ${zone.type}<br>
+        Основание: ${esc(zone.legal_basis)}<br>
+        Радиус защиты: ${zone.radius_km} км<br>
+        Твои координаты: ${lat.toFixed(6)}, ${lng.toFixed(6)}
+      </div>
+      
+      <p style="margin:12px 0;font-size:14px;line-height:1.5">
+        На этой территории <strong>категорически запрещён поиск археологических предметов</strong> 
+        без специального разрешения (открытого листа). Нарушение грозит конфискацией оборудования, штрафом и уголовной ответственностью.
+      </p>
+      
+      <div class="card">
+        <h4>Что можно сделать?</h4>
+        <ul style="padding-left:18px;margin:8px 0;font-size:13.5px;color:var(--paper-dim)">
+          <li>Зафиксируй объект визуально (фото, описание)</li>
+          <li>Не перемещай и не раскапывай ничего</li>
+          <li>Сообщи находку в ближайший музей или Институт истории НАН Беларуси</li>
+        </ul>
+      </div>
+      
+      <button class="btn btn-primary block" id="reportMuseum" style="margin-top:12px">
+        <svg class="ic"><use href="#i-book"/></svg> Сообщить в музей
+      </button>
+      
+      <button class="btn btn-ghost block" id="goBack" style="margin-top:8px">Вернуться к карте</button>
+    `,
+    mount(){
+      $('#reportMuseum').onclick=()=>{
+        // Здесь можно открыть форму обратной связи или email
+        toast('Спасибо за ответственность! Мы поможем связаться с музеем.','success');
+        popSheet();
+      };
+      $('#goBack').onclick=popSheet;
+    }
+  };
+};
 function setOpacity(v,fromSheet){state.set.opacity=v;histPane.style.opacity=v;saveSet();
   const pct=Math.round(v*100)+'%';
   if(!fromSheet)$('#opacityRange').value=Math.round(v*100);
