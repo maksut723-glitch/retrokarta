@@ -11,6 +11,13 @@ const CATS={
   place:{n:'Урочища',hex:'#5b8fe8',i:'i-mound'},
   heritage:{n:'Наследие',hex:'#e8503a',i:'i-heritage'},
   note:{n:'Заметки',hex:'#c9b78d',i:'i-note'}};
+// Археологические зоны запрета поиска (примеры Минской области)
+const PROTECTED_ZONES = [
+  {id:'pz-studzyanka', name:'Студянское городище', type:'archaeological', lat:54.3300, lng:28.6500, radius_km:1.2, legal_basis:'Решение Миноблисполкома №17 от 2020 г.'},
+  {id:'pz-krichev', name:'Кричевский курган', type:'burial_mound', lat:53.9000, lng:32.1500, radius_km:0.8, legal_basis:'Перечень объектов культурного наследия Республики Беларусь'},
+  {id:'pz-naroch-cemetery', name:'Нарочанское кладбище XIX в.', type:'cemetery', lat:54.7800, lng:26.6500, radius_km:0.5, legal_basis:'Закон РБ "О погребении и похоронном деле"'},
+  {id:'pz-slutsk-palace', name:'Слуцкий замок (охранная зона)', type:'monument', lat:54.0900, lng:27.5300, radius_km:1.0, legal_basis:'Постановление Совета Министров РБ №144'}
+];
 const ERAS={'XVII':'#e8503a','XVIII':'#5b8fe8','XIX':'#d9a13c','XX':'#3fbf8f'};
 const STATUS={new:{n:'Новая',hex:'#d9a13c'},ok:{n:'Проверено',hex:'#3fbf8f'},museum:{n:'Сообщить в музей',hex:'#e8503a'}};
 const state={finds:[],layers:[],set:{opacity:.75,base:'osm',swipe:false,swipeX:.5,acc:true,wake:false},
