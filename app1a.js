@@ -74,6 +74,27 @@ function initMap(){
   activeBase=baseLayers[state.set.base]||baseLayers.osm;activeBase.addTo(map);
   L.control.scale({metric:true,imperial:false,position:'topleft'}).addTo(map);
   markers=L.layerGroup().addTo(map);
+  // Отрисовка защитных зон
+PROTECTED_ZONES.forEach(z => {
+  L.circle([z.lat, z.lng], {
+    radius: z.radius_km * 1000,
+    color: '#e8503a',
+    weight: 2,
+    fillOpacity: 0.15,
+    interactive: false,
+    className: 'protected-zone'
+  }).addTo(map);
+  
+  // Метка центра зоны
+  L.marker([z.lat, z.lng], {
+    icon: L.divIcon({
+      className: '',
+      html: `<div class="pin" style="background:radial-gradient(circle at 35% 30%,#e8503a,#a52a1c 55%,rgba(0,0,0,.45))"><svg class="ic"><use href="#i-warn"/></svg></div>`,
+      iconSize: [34, 42],
+      iconAnchor: [17, 40]
+    })
+  }).bindTooltip(`${z.name} (${z.type})`, {direction:'top', offset:[0,-36]}).addTo(map);
+});
   navLine=L.polyline([],{color:'#e8503a',weight:3,dashArray:'6 8',opacity:.9}).addTo(map);
   state.measure.group=L.layerGroup().addTo(map);
   map.on('move',onMapMove);map.on('moveend zoomend viewreset resize',onMapSettle);
